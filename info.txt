@@ -1,0 +1,8 @@
+Vinyl 33 es una pagina de venta de vinilos, la cual tiene 
+como prioridad acercar a todas las personas la posibilidad 
+de acceder a comprar discos de vinilo de forma sencilla.
+ 
+La representación realizada en la plataforma scratch tuvo 
+como idea imaginar una posible tienda de web donde en base 
+a un stock controlado se ofrecen los vinilos disponibles a 
+la venta.
